@@ -61,4 +61,25 @@ public class Alumno extends Persona{
     public void setNotaHistoria(double notaHistoria) {
         this.notaHistoria = notaHistoria;
     }
+
+    @Override
+    public String saludar(){
+        String saludar = super.saludar();
+        return saludar + " soy alumno y mi nombre es " + getNombre();
+    }
+
+    public double calcularPromedio(){
+        //System.out.println("Calcular Promedio " + Alumno.class.getCanonicalName());
+        return (notaHistoria + notaCastellano + notaMatematica) / 3;
+    }
+
+    @Override
+    public String toString() {
+        return super.toString() +
+                "\ninstitucion='" + institucion + '\'' +
+                ", notaMatematica=" + notaMatematica +
+                ", notaCastellano=" + notaCastellano +
+                ", notaHistoria=" + notaHistoria +
+                ", promedio=" + this.calcularPromedio();
+    }
 }

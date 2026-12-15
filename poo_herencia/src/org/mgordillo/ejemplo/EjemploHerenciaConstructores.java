@@ -55,6 +55,9 @@ public class EjemploHerenciaConstructores {
                 System.out.println("Nota Idiomas: " + ((AlumnoInternacional) persona).getNotaIdiomas());
                 System.out.println("Pais: " + ((AlumnoInternacional) persona).getPais());
             }
+            System.out.println("================Sobre escritura promedio=======================");
+            System.out.println("Promedio: " + (((Alumno) persona).calcularPromedio()));
+            System.out.println("================Sobre escritura promedio=======================");
         }
 
         if (persona instanceof Profesor){
@@ -63,6 +66,8 @@ public class EjemploHerenciaConstructores {
 
         }
 
+        System.out.println("================Sobre escritura saludar=======================");
+        System.out.println(persona.saludar());
         System.out.println("=======================================");
 
     }
